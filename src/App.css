@@ -1,0 +1,91 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#root {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px;
+  text-align: left;
+}
+
+.page h1,
+.page h2,
+.page h3 {
+  margin: 0 0 12px;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid #e1e1e1;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+input,
+select,
+button {
+  font-size: 14px;
+  padding: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #d8d8d8;
+  padding: 8px;
+  vertical-align: top;
+}
+
+.button-row {
+  display: flex;
+  gap: 8px;
+}
+
+.danger {
+  background: #b12323;
+  color: #fff;
+  border: none;
+}
+
+.error {
+  color: #b12323;
+}
+
+.success {
+  color: #176b2d;
+}
+
+.hint {
+  margin: 4px 0;
+  color: #555;
+  font-size: 13px;
+}
